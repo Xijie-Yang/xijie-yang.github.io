@@ -224,7 +224,6 @@ function App() {
         </a>
         , <a href="https://github.com/Yang-Xijie">GitHub/Yang-Xijie</a>,{" "}
         <a href="https://github.com/Xijie-Yang">GitHub/Xijie-Yang</a>,{" "}
-        <a href="https://github.com/Ex-Studio/">GitHub/Ex-Studio</a>,{" "}
         <a href="https://xijie-yang.github.io/SDG/">SDG Publications</a>
       </p>
 
@@ -258,7 +257,8 @@ function App() {
         <small>
           (Second Prize in the 2022 Mobile Application Innovation Contest)
         </small>
-        , <a href="https://github.com/Ex-Studio/ExSticky">ExSticky</a>
+        , <a href="https://github.com/Ex-Studio/ExSticky">ExSticky</a>,{" "}
+        <a href="https://github.com/Ex-Studio/">GitHub/Ex-Studio</a>
       </p>
 
       <p>
