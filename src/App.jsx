@@ -139,15 +139,15 @@ function App() {
       <p>
         <strong>
           InternW0-Δ: An Embodied World Model Bridging Predictive Dynamics and
-          Actions [ICLR 2026]
+          Actions [ICLR 2027]
         </strong>
       </p>
       <p>
-        <a href="https://internrobotics.github.io/InternW0-Delta/">
+        <a href="https://sage-physicalai.github.io/InternW0-Delta/">
           Project Page
         </a>
         , <a href="https://arxiv.org/abs/2609.31394">Paper</a>,{" "}
-        <a href="https://github.com/InternRobotics/InternW0-Delta">Code</a>
+        <a href="https://github.com/Sage-PhysicalAI/InternW0-Delta">Code</a>
       </p>
       <p className="paper-intro">
         InternW0-Δ enables generalist robot manipulation by unifying visual
@@ -175,7 +175,7 @@ function App() {
         <a href="https://eag-pt.github.io">Project Page</a>,{" "}
         <a href="https://arxiv.org/abs/2601.23065">Paper (arXiv)</a>,{" "}
         <a href="https://doi.org/10.1145/3799902.3811054">Paper (Publisher)</a>,{" "}
-        <a href="https://github.com/InternRobotics/EAG-PT">Code</a>
+        <a href="https://github.com/Sage-PhysicalAI/EAG-PT">Code</a>
       </p>
       <p className="paper-intro">
         EAG-PT reconstructs indoor scenes with 2D Gaussians for editable diffuse
