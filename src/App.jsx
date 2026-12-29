@@ -10,7 +10,7 @@ function App() {
           <h2>About</h2>
 
           <p>
-            <strong>Xijie Yang | 杨希杰</strong>
+            <strong>Xijie Yang | YangXijie | 杨希杰</strong>
           </p>
         </div>
         <img
@@ -118,8 +118,9 @@ function App() {
         <strong>WeChat:</strong> y564197835
       </p>
       <p>
-        <strong>Personal Email:</strong>{" "}
-        <a href="mailto:564197835@qq.com">564197835@qq.com</a>
+        <strong>Personal Emails:</strong>{" "}
+        <a href="mailto:564197835@qq.com">564197835@qq.com</a>,{" "}
+        <a href="mailto:yangxijie428@gmail.com">yangxijie428@gmail.com</a>
       </p>
       <p>
         <strong>Affiliation Emails:</strong>{" "}
@@ -138,7 +139,7 @@ function App() {
       <p>
         <strong>
           InternW0-Δ: An Embodied World Model Bridging Predictive Dynamics and
-          Actions [arXiv]
+          Actions [ICLR 2026]
         </strong>
       </p>
       <p>
@@ -223,6 +224,7 @@ function App() {
         </a>
         , <a href="https://github.com/Yang-Xijie">GitHub/Yang-Xijie</a>,{" "}
         <a href="https://github.com/Xijie-Yang">GitHub/Xijie-Yang</a>,{" "}
+        <a href="https://github.com/Ex-Studio/">GitHub/Ex-Studio</a>,{" "}
         <a href="https://xijie-yang.github.io/SDG/">SDG Publications</a>
       </p>
 
@@ -239,20 +241,6 @@ function App() {
       </p>
 
       <h2>Miscellaneous</h2>
-
-      <p>
-        <strong>Tech Stack:</strong> Programming:{" "}
-        <a href="https://www.python.org">Python</a>,{" "}
-        <a href="https://pytorch.org">PyTorch</a>,{" "}
-        <a href="https://developer.nvidia.com/cuda">CUDA</a>,{" "}
-        <a href="https://developer.apple.com/metal/">Metal</a>; App dev:{" "}
-        <a href="https://developer.apple.com/swift/">Swift</a>,{" "}
-        <a href="https://developer.apple.com/swiftui/">SwiftUI</a>; Web dev:{" "}
-        <a href="https://react.dev">React</a>; Tools:{" "}
-        <a href="https://www.sketch.com">Sketch</a>,{" "}
-        <a href="https://www.apple.com/in/keynote/">Keynote</a>,{" "}
-        <a href="https://www.apple.com/final-cut-pro/">FCP</a>
-      </p>
 
       <p>
         <strong>Interesting Projects:</strong>{" "}
@@ -318,7 +306,36 @@ function App() {
         >
           WACV
         </a>{" "}
-        <small>x2</small>
+        <small>x2</small>,{" "}
+        <a
+          href="https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/"
+          title="IEEE International Conference on Robotics and Automation"
+        >
+          ICRA
+        </a>{" "}
+        <small>x1</small>,{" "}
+        <a
+          href="https://jcgt.org"
+          title="Journal of Computer Graphics Techniques"
+        >
+          JCGT
+        </a>{" "}
+        <small>x1</small>
+      </p>
+
+      <p>
+        <strong>Tech Stack:</strong> Programming:{" "}
+        <a href="https://openai.com/codex/">Codex</a>,{" "}
+        <a href="https://www.python.org">Python</a>,{" "}
+        <a href="https://pytorch.org">PyTorch</a>,{" "}
+        <a href="https://developer.nvidia.com/cuda">CUDA</a>,{" "}
+        <a href="https://developer.apple.com/metal/">Metal</a>; App dev:{" "}
+        <a href="https://developer.apple.com/swift/">Swift</a>,{" "}
+        <a href="https://developer.apple.com/swiftui/">SwiftUI</a>; Web dev:{" "}
+        <a href="https://react.dev">React</a>; Tools:{" "}
+        <a href="https://www.sketch.com">Sketch</a>,{" "}
+        <a href="https://www.apple.com/in/keynote/">Keynote</a>,{" "}
+        <a href="https://www.apple.com/final-cut-pro/">FCP</a>
       </p>
 
       <p>
