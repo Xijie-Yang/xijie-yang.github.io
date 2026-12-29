@@ -10,7 +10,7 @@ function App() {
           <h2>About</h2>
 
           <p>
-            <strong>Xijie Yang | YangXijie | 杨希杰</strong>
+            <strong>Xijie Yang | 杨希杰</strong>
           </p>
         </div>
         <img
